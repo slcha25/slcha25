@@ -20,8 +20,8 @@ Through my Extern IoT defense project, The Knowledge House cybersecurity labs an
 I am always curious, ready to learn, and excited to contribute. Feel free to reach out if you know of a project, job, or internship opportunity where I can help and continue growing.
 
 - 🔭 Currently working on the [TKH Cybersecurity Final Capstone](https://github.com/slcha25/TKH-Final-Capstone)
-- 🌱 Currently learning through the **AWS AI Programmer Nanodegree Program**
-- 🎯 Career interests: **SOC Analyst** and **Marketing Analyst**
+- 🌱 Currently learning through the **CompTIA Security + certifcate**
+- 🎯 Career interests: **SOC Analyst** and **AI Engineer**
 - 📍 Based in **New York**
 - 📫 Reach me at **s.leng.chan@outlook.com**
 - ⚡ Fun fact: I love cartoons and Japanese anime because they let me explore imagination beyond reality. At the same time, I enjoy digging into real-world data, finding the meaning behind the numbers, and using evidence to support my ideas.
@@ -55,11 +55,12 @@ My portfolio is organized into four areas that reflect my technical background a
 
 ### 🤖 AI & Agentic Development
 
-| Project | What I Worked On | Tools & Skills |
+| Project | What I Worked On | Tools & Skills | 
 |---|---|---|
-| [FounderPulse](https://github.com/slcha25/FounderPulse) | Created an AI multi-agent operating system that evaluates startup applicants and recommends whether to accept or reject them. | AI agents, multi-agent workflows, evaluation systems, decision support |
-| [AI Agent for Tailoring Resumes](https://github.com/slcha25/AI-Agent-for-tailor-resume) | Created AI agents that filter job opportunities, identify roles that match my interests, and tailor my resume and cover letter to each job description. | AI agents, job matching, resume tailoring, ATS-focused workflows |
-| [Behavior Decode](https://github.com/slcha25/Behavior-Decode) | Built an AI application that analyzes behavior, personality, and possible intentions shown in videos. | AI analysis, video analysis, behavioral insights, application development |
+| [FounderPulse](https://github.com/slcha25/FounderPulse) | Created an AI multi-agent operating system that evaluates startup applicants and recommends whether to accept or reject them. | AI agents, Multi-agent workflows, Evaluation systems, Decision support |
+| [AI Agent for Tailoring Resumes](https://github.com/slcha25/AI-Agent-for-tailor-resume) | Created AI agents that filter job opportunities, identify roles that match my interests, and tailor my resume and cover letter to each job description. | AI agents, Job matching, Resume tailoring, ATS-focused workflows |
+| [AI-Automation-Assistant](https://github.com/slcha25/AI-Automation-Assistant) | Help Non-profit organization to build AI automation assistant to reduce repetitive tasks. | AI Automation, Claude, Make.com, Application development|
+| [AI-Programmer-Capstone-Project](https://github.com/slcha25/AI-Programmer-Capstone-Project) | built pre-trained image models to classify the pets and a transformer model I trained from scratch to decide whether a movie review is positive or negative. | Python, PyTorch ,Transformers, Model evaluation |
 
 ## Technical Skills
 
