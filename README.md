@@ -13,7 +13,7 @@
 
 ## About Me
 
-I am currently building my career in **cybersecurity** and **marketing analytics**, with a strong interest in **SOC Analyst** and **Marketing Analyst** opportunities.
+I am currently building my career in **cybersecurity** and **AI Engineer**, with a strong interest in **SOC Analyst** and **AI Engineer** opportunities.
 
 Through my Extern IoT defense project, The Knowledge House cybersecurity labs and capstone, and marketing analytics projects, I have gained hands-on experience in security monitoring, incident response, network fundamentals, and data analysis. My cybersecurity foundation includes the CIA triad, TCP/IP, the OSI model, Linux, and Python. I also enjoy turning complex data into clear insights and practical recommendations.
 
